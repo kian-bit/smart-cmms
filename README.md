@@ -1,0 +1,2 @@
+# smart-cmms
+requirements.txt
